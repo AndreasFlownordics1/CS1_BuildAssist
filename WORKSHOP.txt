@@ -1,0 +1,53 @@
+Title
+-----
+CS1_BuildAssist
+
+Description (everything below this line, in the Workshop's own markup)
+-----
+[h1]Build with a larger toolbar, and choose what the map shows[/h1]
+
+The toolbar holds more icons. Roads sit in tabs of their own. While you draw, the length, the slope and the angles stand on the map. A ruler measures anything. You can hide Chirper, with its sound, the buildings, and the icons above them.
+
+[h1]Do you come from the old mods?[/h1]
+Turn off Yet Another Toolbar, Better Road Toolbar, Sane Snapping Settings, Measure It!, Precision Engineering, Toggle It! and No Problem Notifications. Turn this one on, and load your city from the main menu. The city is the same with or without this mod. It writes nothing into the save.
+
+[h1]How to begin[/h1]
+[list]
+[*]Press Ctrl + Shift + B, or the gear at the end of the toolbar.
+[*]T folds the toolbar to one row and back.
+[*]N opens the ruler. Click places on the map. A right click takes the last place away. Esc closes it, and the tool you had comes back.
+[*]Hold Ctrl while you build to turn in steps of 5 degrees. Hold Shift for more numbers.
+[*]Ctrl + Shift + N hides the problem icons and shows them again.
+[/list]
+The bottom of the window says what the mouse points at.
+
+[h1]What you can do[/h1]
+[list]
+[*]Give the toolbar 1 to 4 rows and up to 16 columns, at 60 to 120 % of the game's size. Find It and Ploppable RICO use the same rows.
+[*]Put highways, pedestrian streets, bike lanes, bus lanes, trams, trolleybuses, monorail and industry roads on tabs of their own.
+[*]Keep snapping for roads, paths, fences and everything else, each with its own choice.
+[*]See the length, the slope, the height and the angles while you draw a road, a track, a path or a pipe. A curve shows its real length and its radius. Lengths are in meters or feet, and in cells of the zoning grid.
+[*]Measure the ground with the ruler, also behind a building and under water.
+[*]Show contour lines, zones and district areas always, never, or when the game wants to.
+[*]Hide road names, district names, city borders, buildings, zone lines, Chirper, and the colors and text around what you build. The buildings are still there. A new message cannot open Chirper again.
+[*]Keep the city in its own colors when a tool would open an info view. The pipes, the power lines and the tunnels still show.
+[*]Hide the problem icons, all of them or only the kinds you choose. A hidden kind can still show when it gets serious.
+[/list]
+
+[h1]Good to know[/h1]
+[list]
+[*]It needs no other mod.
+[*]The mod writes nothing to the city. A city saved with it opens without it.
+[*]A hidden problem is still there. The building still has it, and its window still tells. Only the icon is left out.
+[*]To bulldoze pipes, open the info view for water first.
+[*]While one of the seven old mods is on, that part of this mod stays off. The window tells which one to turn off. The problem icons wait until both Toggle It! and No Problem Notifications are off.
+[*]If you still have Toggle It!, open a city once before you turn it off. Your choices there are copied then. Settings from the other old mods are not copied.
+[*]You can change every key in Options > CS1_BuildAssist, except Shift. Each part can be turned off by itself.
+[*]Precision Engineering also shows the distance to the nearest road, and lines when you hold Alt. The game has guides of its own now. Toggle It! has a shortcut for each switch and a small panel on the map. Here there is one shortcut, and the rest is in the window.
+[/list]
+
+[h1]If something goes wrong[/h1]
+Write what you did and what happened. The game's log, output_log.txt in the folder Cities_Data, has lines that begin with [CS1_BuildAssist]. Copy only those lines. Other lines can have codes for your login in them.
+
+[h1]Thanks[/h1]
+The ideas come from [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2448994345]Yet Another Toolbar[/url] by sway, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2502526929]Better Road Toolbar[/url] by Delta 5-1, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2987607263]Sane Snapping Settings[/url] by Delta 5-1, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1768810491]Measure It![/url] by Keallu, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=445589127]Precision Engineering[/url] by Simie, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1764637396]Toggle It![/url] by Keallu and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2866992009]No Problem Notifications[/url] by macsergey. The code and the windows here are new.

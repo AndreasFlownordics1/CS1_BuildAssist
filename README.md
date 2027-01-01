@@ -13,6 +13,8 @@ This is the source code of version 1.2.0, the same that comes with the mod on th
 | Folder | What it holds |
 | --- | --- |
 | `src/BuildAssist` | The mod, in C# 3 |
+| `tests` | What checks the mod, run by `test.ps1`. Some of it plays the mod in Unity and needs more than the game |
+| `workshop` | What belongs to the Workshop page. `WORKSHOP.txt` has the text of the page |
 
 Almost every file begins by telling what it is for. Good places to start: `Controller.cs` ties the parts together, `Toolbar.cs` and `RoadTabs.cs` hold the larger toolbar, and `Readouts.cs` and `Ruler.cs` the numbers on the map.
 
